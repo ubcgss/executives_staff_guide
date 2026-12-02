@@ -15,7 +15,9 @@ executives should review contracts and MOUs, helping develop an initial
 understanding before consulting lawyers for advice. To help with this, the
 [Claude skill](#do-it-with-claude) at the end runs a full analysis for you.
 
-The method comes from the GSS contract workshop (November 2026).
+The method comes from the
+[GSS contract workshop]({{ '/assets/documents/contracts-and-mous-workshop-slides.pptx' | relative_url }})
+(November 2026).
 
 ---
 
