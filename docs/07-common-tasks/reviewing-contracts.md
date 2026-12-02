@@ -9,15 +9,15 @@ permalink: /docs/07-common-tasks/reviewing-contracts/
 # Reviewing Contracts and MOUs
 
 Executives sign venue bookings, contractor agreements, sponsorships, space-use
-agreements and MOUs every year, usually without a lawyer reading them first.
-This page is the short version of the method taught at the GSS contract
-workshop (November 2026). The [Claude skill](#do-it-with-claude) at the end
-runs the full version for you.
+agreements and MOUs every year, and need to understand the legal consequences
+of these agreements while minimizing legal costs. This short guide explains how
+executives should review contracts and MOUs, helping develop an initial
+understanding before consulting lawyers for advice. To help with this, the
+[Claude skill](#do-it-with-claude) at the end runs a full analysis for you.
 
-{: .note }
-> Read what a document **commits GSS to**, not what it is called. "Just an
-> MOU", "a standard form" and "everyone signs this" are not reasons to skip the
-> review.
+The method comes from the
+[GSS contract workshop]({{ '/assets/documents/contracts-and-mous-workshop-slides.pptx' | relative_url }})
+(November 2026).
 
 ---
 
@@ -127,7 +127,14 @@ Code. Give it the agreement and any emails about it, and it returns:
 > *"Is this MOU with the faculty binding? What should we push back on?"*
 
 {: .warning }
-> **You still check.** The review is an aid, not legal advice. The President
-> and the FO must see it before anything is sent to the other side or signed.
-> Before using Claude for GSS work, turn off model training in **Settings →
-> Privacy**. Don't upload personal information the review doesn't need.
+> **Before you rely on this review or use Claude:**
+>
+> 1. **This does not constitute legal advice.** The review is an aid. The
+>    President and the FO should review the contract in detail before signing.
+> 2. **Keep the contract private.** Before using Claude for GSS work, turn off
+>    model training in **Settings → Privacy**. Don't upload any personal
+>    information; remove it first. If the contract has a confidentiality clause,
+>    check that it allows you to share the document with a service like Claude.
+>    Failing to do so might constitute a breach of the contract's
+>    confidentiality terms, the GSS Confidentiality Agreement you signed, the
+>    GSS Privacy Policy, or BC's Personal Information Protection Act (PIPA).
