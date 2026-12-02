@@ -31,10 +31,20 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
 
+      - name: Package Claude skills for download
+        run: |
+          mkdir -p assets/skills
+          for s in review-gss-contract; do
+            (cd .claude/skills && zip -qr "../../assets/skills/$s.zip" "$s")
+          done
+
       - name: Build with Jekyll
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:
           JEKYLL_ENV: production
+
+      - name: Check skill downloads are in the site
+        run: test -f _site/assets/skills/review-gss-contract.zip
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

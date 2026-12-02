@@ -84,6 +84,7 @@ docs/
     key-contacts.md
     agreements-leases.md
     recurring-obligations.md
+  07-common-tasks/          # tasks every executive does: reviewing-contracts.md
 _config.yml                 # Jekyll + Just the Docs config
 ```
 
@@ -156,3 +157,7 @@ This repo is copy mode: its skills and agents are committed to git here as real 
 re-run `./sync.sh` after editing a source, and `./sync.sh --check` to prove parity.
 `SKILLS.md` at the repo root lists what is currently installed.
 <!-- agent_skills:end -->
+
+The Pages workflow zips `.claude/skills/review-gss-contract/` into `assets/skills/` (gitignored)
+so executives can download it from `docs/07-common-tasks/`. This repo is public: skills synced
+here come from the `gss-shared` drawer and must contain no internal paths, people or matters.

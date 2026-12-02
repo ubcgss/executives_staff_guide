@@ -11,7 +11,8 @@ Student Society of UBC Vancouver. It consolidates policies, procedures, and
 recurring tasks into one searchable resource.
 
 The guide now includes top-level sections for each executive role, a full
-Financial Officer reference, and a Facilities operating reference. Non-FO role
+Financial Officer reference, a Facilities operating reference, and Common Tasks
+that every executive does. Non-FO role
 sections are intentionally skeletal until current source materials are added.
 
 The GSS fiscal year runs **June 1 through May 31**.
@@ -28,6 +29,7 @@ The GSS fiscal year runs **June 1 through May 31**.
 | [VP Students](docs/04-vp-students/) | Placeholder for student engagement, AO support, funds, and events |
 | [Financial Officer](docs/05-financial-officer/) | Detailed FO responsibilities, recurring tasks, systems, governance, and transition |
 | [Facilities](docs/06-facilities/) | Spaces, active projects, contacts, agreements, leases, and recurring obligations |
+| [Common Tasks](docs/07-common-tasks/) | Tasks every executive does, such as reviewing contracts and MOUs |
 
 ---
 
