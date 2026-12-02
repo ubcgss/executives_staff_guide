@@ -12,11 +12,12 @@ To add or change a skill or agent, see
 these are generated, and an edit is overwritten on the next sync.
 
 Installed as **real files** (this repo commits them), so a source edit needs `./sync.sh`.
-Drawers: `frontend`
+Drawers: `frontend`, `gss-shared`
 
-## Skills (1)
+## Skills (2)
 
 - `frontend-skill`
+- `review-gss-contract`
 
 Installed for claude, codex. The `core` drawer is installed globally rather than
 per-repo, so its skills are available here too without appearing above.

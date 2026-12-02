@@ -93,6 +93,11 @@ their time on judgement calls instead of reading the document for the first time
 > puts maintenance, insurance, or termination risk on the GSS, and list the
 > questions I should bring to our lawyer."*
 
+For venue bookings, contractor agreements, sponsorships and MOUs, use the
+`review-gss-contract` skill described in
+[Reviewing Contracts and MOUs](../../../07-common-tasks/reviewing-contracts/).
+It is open to every executive.
+
 **You still check:** everything with the lawyer. Treat Claude's reading as
 preparation, never as legal advice.
 
